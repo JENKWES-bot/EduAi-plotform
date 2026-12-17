@@ -1,1 +1,1 @@
-# EduAi-plotform
+# EduAi-platform
